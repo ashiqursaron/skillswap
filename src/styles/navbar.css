@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@plugin "daisyui";
+/* navbar.css */
+/* 
+/* === BASE / PALETTE ===
+We're using a small custom palette that works well with Tailwind's neutral backgrounds.
+Primary: indigo-ish (for buttons / badges)
+Accent: soft teal (for hover/accents)
+Glass: translucent white/blur for navbar background
+*/
+:root{
+  --brand-primary: #4f46e5; /* indigo-600 */
+  --brand-primary-600: #4338ca;
+  --brand-accent: #06b6d4;  /* cyan-500 */
+  --glass-bg: rgba(255,255,255,0.72);
+  --glass-border: rgba(79,70,229,0.08);
+  --muted: #6b7280; /* gray-500 */
+  --panel-shadow: 0 6px 24px rgba(16,24,40,0.06);
+}
+
+/* Sticky glass navbar */
+.site-navbar {
+  backdrop-filter: saturate(120%) blur(6px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.86), rgba(255,255,255,0.82));
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+  box-shadow: var(--panel-shadow);
+}
+
+/* Brand styling */
+.brand-text {
+  color: var(--brand-primary);
+  letter-spacing: -0.01em;
+}
+.brand-mark-fill {
+  fill: var(--brand-primary-600);
+}
+
+/* NAV LINKS (desktop) */
+.nav-link {
+  color: rgba(17,24,39,0.88);
+  font-weight: 500;
+  padding: 0.45rem 0.55rem;
+  border-radius: 0.5rem;
+  transition: all 180ms ease;
+}
+.nav-link:hover {
+  color: white;
+  background: linear-gradient(90deg, var(--brand-primary), var(--brand-primary-600));
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(79,70,229,0.12);
+}
+
+/* Buttons (desktop) */
+.btn-ghost {
+  color: var(--brand-primary-600);
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background 150ms;
+}
+.btn-ghost:hover {
+  background: rgba(79,70,229,0.06);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg,var(--brand-primary),var(--brand-primary-600));
+  color: white;
+  padding: 0.52rem 0.95rem;
+  border-radius: 0.6rem;
+  box-shadow: 0 6px 20px rgba(79,70,229,0.12);
+  font-weight: 700;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(79,70,229,0.16);
+}
+
+/* Avatar dropdown (desktop) */
+.avatar-btn{
+  background: transparent;
+  border: 1px solid rgba(15,23,42,0.04);
+  padding: 4px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.dropdown {
+  position: relative;
+}
+.dropdown-panel{
+  display: none;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 170px;
+  background: white;
+  border-radius: 0.6rem;
+  box-shadow: 0 8px 30px rgba(15,23,42,0.08);
+  padding: 0.4rem;
+  border: 1px solid rgba(15,23,42,0.04);
+  z-index: 60;
+}
+.dropdown:hover .dropdown-panel,
+.dropdown:focus-within .dropdown-panel{
+  display: block;
+}
+.dropdown-item{
+  display: block;
+  padding: 0.6rem 0.75rem;
+  font-weight: 500;
+  color: rgba(17,24,39,0.9);
+  border-radius: 0.45rem;
+  transition: background 120ms;
+  width: 100%;
+  text-align: left;
+}
+.dropdown-item:hover{
+  background: rgba(15,23,42,0.03);
+}
+
+/* MOBILE HAMBURGER + PANEL */
+.nav-toggle { display:none; }
+.hamburger {
+  width: 42px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.hamburger span{
+  display:block;
+  width:22px;
+  height:2px;
+  background: rgba(17,24,39,0.8);
+  border-radius:2px;
+  transition: all 180ms ease;
+  margin: 3px 0;
+}
+
+/* mobile menu panel */
+.mobile-menu{
+  display:none;
+  position: absolute;
+  right: 14px;
+  top: 62px;
+  width: calc(100vw - 36px);
+  max-width: 320px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(2,6,23,0.12);
+  padding: 0.6rem;
+  z-index: 80;
+  border: 1px solid rgba(15,23,42,0.04);
+}
+
+/* when toggle checked, show mobile menu and animate hamburger */
+.nav-toggle:checked + .hamburger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle:checked + .hamburger span:nth-child(2) { opacity: 0; transform: scale(0.2); }
+.nav-toggle:checked + .hamburger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.nav-toggle:checked ~ .mobile-menu { display: block; }
+
+/* mobile links */
+.mobile-link{
+  display:block;
+  font-weight:600;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  color: rgba(17,24,39,0.9);
+  transition: background 140ms;
+}
+.mobile-link:hover{ background: rgba(15,23,42,0.03); }
+.mobile-link-cta{
+  background: linear-gradient(90deg,var(--brand-primary),var(--brand-primary-600));
+  color: white;
+  margin-top: 6px;
+}
+
+/* mobile user block */
+.mobile-divider{ height:1px; background: rgba(15,23,42,0.04); margin: 0.5rem 0; border-radius: 2px; }
+.mobile-user{ display:flex; align-items:center; gap:0.75rem; padding: 0.5rem 0.1rem; }
+.mobile-logout{ margin-top:6px; color: var(--brand-primary-600); font-weight:700; }
+
+/* small responsive tweaks */
+@media(min-width:768px){
+  .mobile-menu{ right: 18px; top: 66px; }
+}
+@media(min-width:1024px){
+  .mobile-menu{ display:none !important; }
+  .hamburger{ display:none; }
+}

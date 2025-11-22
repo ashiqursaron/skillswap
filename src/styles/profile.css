@@ -1,0 +1,91 @@
+/* Wrapper to center the card */
+.profile-wrapper {
+  min-height: 100vh;
+  background: #f5f6f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card styling */
+.profile-card {
+  background: #fff;
+  max-width: 400px;
+  width: 100%;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e3e3e3;
+  text-align: center;
+  font-family: sans-serif;
+  /* text-align: center; */
+}
+
+/* Title */
+.profile-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Avatar */
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 60px;
+  object-fit: cover;
+  margin: 0 auto 20px auto; /* <-- top 0, bottom 20px, auto left/right centers it */
+  display: block; /* needed for auto margins to work */
+  border: 2px solid #ccc;
+}
+
+
+/* Info */
+.profile-info {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.profile-info div {
+  margin-bottom: 10px;
+}
+
+/* Update button */
+.profile-btn {
+  padding: 12px 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+  background-color: #6c63ff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.profile-btn:hover {
+  background-color: #5a53e6;
+}
+
+
+/* Input fields for profile update (reuse for consistency) */
+.profile-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s, background 0.2s;
+}
+
+.profile-input:focus {
+  border-color: #6c63ff;
+  background: #fff;
+}
+
+/* Reuse .profile-btn from Profile for Save button */

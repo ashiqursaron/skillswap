@@ -1,0 +1,17 @@
+/* footer.css */
+.footer {
+  background-color: #1f2937; /* Dark gray */
+  color: #f9fafb;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer a {
+  color: #4f46e5;
+  margin: 0 0.5rem;
+}
+
+.footer p {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+}

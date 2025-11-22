@@ -1,0 +1,74 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners.",
+    "image": "/images/skill1.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers.",
+    "image": "/images/skill2.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Intro to Python",
+    "providerName": "Michael Chen",
+    "providerEmail": "michael@skillswap.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Beginner Python programming for web & data basics.",
+    "image": "/images/skill1.jpg",
+    "category": "Programming"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Yoga for Beginners",
+    "providerName": "Priya Singh",
+    "providerEmail": "priya@skillswap.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Gentle yoga sessions for improving flexibility and breathing.",
+    "image": "/images/skill2.jpg",
+    "category": "Fitness"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Basic Photography",
+    "providerName": "Liam O'Connor",
+    "providerEmail": "liam@skillswap.com",
+    "price": 18,
+    "rating": 4.5,
+    "slotsAvailable": 2,
+    "description": "Learn composition, lighting and phone-camera tricks.",
+    "image": "/images/skill1.jpg",
+    "category": "Art"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Beginner Spanish",
+    "providerName": "Maria Lopez",
+    "providerEmail": "maria@skillswap.com",
+    "price": 12,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational Spanish for travelers and beginners.",
+    "image": "/images/skill2.jpg",
+    "category": "Language"
+  }
+]
